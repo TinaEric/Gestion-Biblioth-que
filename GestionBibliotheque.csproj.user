@@ -1,0 +1,107 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="Accueil.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="adherent.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Adherent\adherentPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Adherent\boxAdherent.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Adherent\fenetreAjouteAdherent.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Adherent\parametre.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Adherent\PretDomicile.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Adherent\PretSurPlace.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Chargement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="composant\AddLivre.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="composant\border.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="composant\boxlivre.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="composant\fenetreAjouteLivre.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="composant\infoLivre.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="composant\LivrePage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="composant\ouvragePage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="composant\textBoxMauel.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Deconnecter\sedeconnecter.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Deconnecter\sinscrireDeco.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Emprunte\EmprunteForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Emprunte\RetourLivre.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="facebook.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="FacebookM.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="home\Page1.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="InfoUser.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="listeLivre.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="ouvrage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="reservation.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="seconnecter.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="showlivre.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="sinscrire.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="telephon.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="whatsapp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="whatsupp.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
